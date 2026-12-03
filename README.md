@@ -19,6 +19,18 @@ I build reliable APIs, scalable backend systems, AI-powered workflows, and cross
 
 ---
 
+## ⚡ Engineering Wrapped 2026
+
+<div align="center">
+
+[![Engineering Wrapped 2026 — contribution activity, streak, and heatmap](./assets/engineering-wrapped.svg)](https://github.com/Dffarhn2004?tab=overview&from=2026-01-01&to=2026-12-31)
+
+<sub>Live year-to-date recap • Automatically updated daily • Based on my public GitHub contribution calendar, including anonymized private activity when enabled.</sub>
+
+</div>
+
+---
+
 ## 👨‍💻 About Me
 
 - ⚙️ Backend-focused developer working with **Go, Node.js, NestJS, PHP, and TypeScript**
