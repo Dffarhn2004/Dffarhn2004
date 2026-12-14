@@ -6,7 +6,7 @@
 
 I build reliable APIs, scalable backend systems, AI-powered workflows, and cross-platform applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://daffaraihan.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://daffaraihan.my.id)
 [![Mibebi](https://img.shields.io/badge/Mibebi-Live_Project-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mibebi.com)
 [![IMUII](https://img.shields.io/badge/IMUII-Lab_Project-7C3AED?style=for-the-badge&logo=rocket&logoColor=white)](https://imuii.id)
 
@@ -44,11 +44,11 @@ I build reliable APIs, scalable backend systems, AI-powered workflows, and cross
 
 ## 🌟 Highlighted Projects
 
-### 👨‍💻 Personal Portfolio — [daffaraihan.vercel.app](https://daffaraihan.vercel.app)
+### 👨‍💻 Personal Portfolio — [daffaraihan.my.id](https://daffaraihan.my.id)
 
 My personal engineering portfolio showcasing selected projects, professional experience, technical work, and achievements.
 
-[![Visit Portfolio](https://img.shields.io/badge/Visit_Portfolio-daffaraihan.vercel.app-0A66C2?style=flat-square&logo=vercel&logoColor=white)](https://daffaraihan.vercel.app)
+[![Visit Portfolio](https://img.shields.io/badge/Visit_Portfolio-daffaraihan.my.id-0A66C2?style=flat-square&logo=vercel&logoColor=white)](https://daffaraihan.my.id)
 
 ### 🍽️ Mibebi — [mibebi.com](https://mibebi.com)
 
